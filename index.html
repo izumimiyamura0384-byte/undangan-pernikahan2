@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d32">
+  <title>The Wedding of Tasia & Arlen</title>
+  <meta name="description" content="Undangan pernikahan Adeta Natasia dan Arlen Hasan, 19 Maret 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="bgMusic" preload="none" loop>
+    <!-- Simpan file audio yang memang kamu punya izin untuk gunakan di assets/music.mp3 -->
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="opening" id="opening">
+    <div class="opening-photo" aria-hidden="true"></div>
+    <div class="floral-corner floral-top" aria-hidden="true">✿</div><div class="floral-corner floral-bottom" aria-hidden="true">✿</div>
+    <div class="opening-shade"></div>
+    <div class="opening-content">
+      <p class="eyebrow">THE WEDDING OF</p>
+      <h1>Tasia <span>&</span> Arlen</h1>
+      <p class="date">19 . 03 . 2027</p>
+      <p class="opening-for">Kepada Yth.</p>
+      <p class="guest-name" id="guestName">Bapak/Ibu/Saudara/i</p>
+      <button class="button button-gold" id="openInvitation">Buka Undangan</button>
+    </div>
+  </div>
+
+  <main id="mainContent" class="hidden">
+    <nav class="top-nav">
+      <a href="#home" class="brand">T <span>&</span> A</a>
+      <div class="nav-links">
+        <a href="#couple">Mempelai</a><a href="#event">Acara</a><a href="#story">Cerita</a><a href="#rsvp">RSVP</a>
+      </div>
+      <button class="music-toggle" id="musicToggle" aria-label="Putar atau jeda musik">♫</button>
+    </nav>
+
+    <section class="hero section" id="home">
+      <div class="hero-image" role="img" aria-label="Foto utama Tasia dan Arlen"><span class="photo-caption">TASIA & ARLEN</span></div>
+      <div class="hero-copy">
+        <p class="eyebrow">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+        <p class="eyebrow">THE WEDDING OF</p>
+        <h2>Tasia <span>&</span> Arlen</h2>
+        <p class="date">19 MARET 2027</p>
+        <p>Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan kami.</p>
+        <a class="text-link" href="#couple">Jelajahi Undangan ↓</a>
+      </div>
+    </section>
+
+    <section class="section quote-section">
+      <p class="eyebrow">WITH LOVE</p>
+      <div class="illustration-placeholder"><span>✧</span><br>Ilustrasi Tasia & Arlen</div>
+      <h2 class="script-title">“Dan di antara tanda-tanda kekuasaan-Nya...”</h2>
+      <p class="verse">QS. Ar-Rum: 21</p>
+      <p class="muted">Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.</p>
+    </section>
+
+    <section class="section couple-section" id="couple">
+      <p class="eyebrow">BRIDE & GROOM</p>
+      <div class="ornament">✧ ─── ❦ ─── ✧</div><h2 class="section-title">Two hearts, one promise</h2>
+      <p class="muted intro">“Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan. Ya Allah, semoga ridha-Mu tercurah mengiringi kami.”</p>
+      <div class="couple-grid">
+        <article class="person">
+          <div class="portrait portrait-bride" role="img" aria-label="Foto Adeta Natasia"><span>THE BRIDE</span></div>
+          <h3>Adeta Natasia</h3><p class="nickname">Tasya</p>
+          <p>Putri dari Bapak Adlis<br>dan Ibu Desnita</p>
+          <p class="family-note">Anak ke-3 dari 5 bersaudara</p>
+          <a class="social-link" href="https://instagram.com/adeta_ntasya" target="_blank" rel="noopener">@adeta_ntasya ↗</a>
+        </article>
+        <div class="ampersand">&</div>
+        <article class="person">
+          <div class="portrait portrait-groom" role="img" aria-label="Foto Arlen Hasan"><span>THE GROOM</span></div>
+          <h3>Arlen Hasan, S.P.</h3><p class="nickname">Arlen</p>
+          <p>Putra dari Bapak Ali Hasan<br>dan Ibu Reflina</p>
+          <p class="family-note">Anak ke-5 dari 7 bersaudara</p>
+          <a class="social-link" href="https://instagram.com/_arlenhs" target="_blank" rel="noopener"> @_arlenhs ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section event-section" id="event">
+      <p class="eyebrow">SAVE THE DATE</p>
+      <div class="ornament">✧ ─── ❦ ─── ✧</div><h2 class="section-title">Wedding Event</h2>
+      <p class="muted">Dengan penuh rasa syukur, kami mengundang Anda untuk hadir dan memberikan doa restu.</p>
+      <div class="countdown" id="countdown">
+        <div><strong id="days">00</strong><span>Hari</span></div>
+        <div><strong id="hours">00</strong><span>Jam</span></div>
+        <div><strong id="minutes">00</strong><span>Menit</span></div>
+        <div><strong id="seconds">00</strong><span>Detik</span></div>
+      </div>
+      <div class="event-grid">
+        <article class="event-card">
+          <p class="eyebrow">AKAD NIKAH</p><h3>Jumat, 19 Maret 2027</h3>
+          <p>10.00 WIB – selesai</p>
+          <p class="location">Jorong Jambu Lipo, Nagari Lubuk Tarok, Kecamatan Lubuk Tarok, Kabupaten Sijunjung.</p>
+        </article>
+        <article class="event-card">
+          <p class="eyebrow">RESEPSI 1</p><h3>Jumat, 19 Maret 2027</h3>
+          <p>13.00 WIB – selesai</p>
+          <p class="location">Jorong Jambu Lipo, Nagari Lubuk Tarok, Kecamatan Lubuk Tarok, Kabupaten Sijunjung.</p>
+          <a class="text-link" href="https://maps.app.goo.gl/uu6RKF1B4vPg8Bya6?g_st=aw" target="_blank" rel="noopener">Buka Google Maps ↗</a>
+        </article>
+        <article class="event-card">
+          <p class="eyebrow">RESEPSI 2</p><h3>Senin, 22 Maret 2027</h3>
+          <p>10.00 WIB – selesai</p>
+          <p class="location">Jorong Koto Tuo Barat (Samping Pustu Koto Tuo), Nagari Siguntur, Kecamatan Sitiung, Kabupaten Dharmasraya, Sumatera Barat.</p>
+          <span class="text-link muted">Link lokasi menyusul</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section story-section" id="story">
+      <p class="eyebrow">A JOURNEY OF LOVE</p><div class="ornament">✧ ─── ❦ ─── ✧</div><h2 class="section-title">Love Story</h2>
+      <div class="timeline">
+        <article><span class="timeline-dot"></span><p class="eyebrow">01 · AWAL PERTEMUAN</p>
+          <p>Tidak ada pertemuan yang terjadi tanpa izin-Nya. Allah mempertemukan kita bukan dalam kebetulan, melainkan dalam ketetapan yang telah ditulis jauh sebelum kita saling mengenal.</p>
+          <p>Kami dipertemukan dalam kesederhanaan, tanpa sengaja, tanpa direncana. Namun sejak saat itu, kami mengerti bahwa hati yang dijaga dalam ketaatan, akan Allah pertemukan dengan cara yang paling indah.</p>
+        </article>
+        <article><span class="timeline-dot"></span><p class="eyebrow">02 · PERJALANAN BERSAMA</p>
+          <p>Perjalanan ini tidak kami lalui dengan genggaman tangan, melainkan dengan doa-doa yang diam-diam dipanjatkan dalam sujud.</p>
+          <p>Kami belajar untuk saling menjaga dari kejauhan, saling mendoakan dalam diam, dan saling menguatkan dalam ketaatan. Ada rindu yang kami titipkan kepada Allah, ada air mata yang kami adukan hanya kepada-Nya.</p>
+          <p>Dari sanalah kami belajar, bahwa cinta yang paling indah adalah cinta yang dijaga karena Allah, bukan cinta yang diumbar karena nafsu.</p>
+        </article>
+        <article><span class="timeline-dot"></span><p class="eyebrow">03 · KOMITMEN</p>
+          <p>Hingga akhirnya Allah mengetuk hati kami dengan keyakinan yang sama.</p>
+          <p>Ini bukan lagi tentang dua orang yang berjalan sendiri, melainkan tentang dua hati yang ingin menyempurnakan separuh agamanya bersama.</p>
+          <p>Dengan penuh rasa syukur dan dengan mengharap ridha Allah, kami memutuskan untuk mengikat janji suci dalam sebuah pernikahan. Bukan sekadar untuk hidup bersama di dunia, tetapi untuk saling menggandeng menuju surga-Nya.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gift-section" id="gift">
+      <p class="eyebrow">WEDDING GIFT</p><div class="ornament">✧ ─── ❦ ─── ✧</div><h2 class="section-title">Tanda Kasih</h2>
+      <p class="muted">Doa restu Anda merupakan hadiah terindah bagi kami. Namun, jika ingin mengirimkan tanda kasih, informasi berikut dapat digunakan.</p>
+      <div class="gift-card">
+        <p class="eyebrow">BANK TRANSFER</p><h3>Nama Bank</h3>
+        <p class="account-number" id="accountNumber">Nomor rekening akan ditambahkan</p>
+        <p>Atas nama: Nama pemilik rekening</p>
+        <button class="button button-outline" id="copyAccount" disabled>Salin nomor rekening</button>
+      </div>
+      <div class="gift-card">
+        <p class="eyebrow">KIRIM HADIAH</p><h3>Alamat Penerima</h3>
+        <p>Alamat lengkap pihak perempuan akan ditambahkan.</p>
+      </div>
+    </section>
+
+    <section class="section rsvp-section" id="rsvp">
+      <p class="eyebrow">KINDLY RSVP</p><div class="ornament">✧ ─── ❦ ─── ✧</div><h2 class="section-title">Wishes & Prayers</h2>
+      <p class="muted">Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu kepada kami.</p>
+      <form id="rsvpForm" class="guest-form">
+        <label>Nama lengkap<input name="name" required maxlength="80" placeholder="Nama Anda"></label>
+        <label>Konfirmasi kehadiran<select name="attendance" required><option value="">Pilih konfirmasi</option><option>Hadir</option><option>Berhalangan hadir</option></select></label>
+        <label>Jumlah tamu<select name="guests"><option value="1">1 orang</option><option value="2">2 orang</option><option value="3">3 orang</option><option value="4">4 orang</option><option value="5">5 orang</option></select></label>
+        <label>Ucapan dan doa<textarea name="message" rows="4" maxlength="500" placeholder="Tuliskan doa dan ucapan untuk kedua mempelai..."></textarea></label>
+        <button class="button button-gold" type="submit">Kirim Konfirmasi & Ucapan</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+      <div class="guestbook"><h3>Ucapan & Doa</h3><div id="guestMessages"><p class="muted">Ucapan yang dikirim akan tampil di sini.</p></div></div>
+    </section>
+
+    <footer class="footer">
+      <p class="eyebrow">THANK YOU</p><h2>Tasia <span>&</span> Arlen</h2>
+      <p>Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Anda berkenan hadir dan memberikan doa restu.</p>
+      <p class="footer-date">19 . 03 . 2027</p>
+      <small>Made with love · Tasia & Arlen</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
